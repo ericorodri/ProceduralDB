@@ -1,0 +1,5 @@
+dados/*.csv
+dados/*.db
+__pycache__/
+*.pyc
+experimentos/fix.py
